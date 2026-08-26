@@ -1,0 +1,24 @@
+:root{
+  --dark-bg: #000000;
+  --gold: #D4AF37;
+  --gold-2: #C99A3B;
+  --white: #FFFFFF;
+  --white-2: #D4D4D4;
+  --black: #000000;
+  --black-2: #1C1C1C;
+  --black-3: #242424;
+  --black-4: #2A2116;
+  --black-5: #55483A;
+  --cream: #FAF3E0;
+  --cream-2: #FDF5E6;
+  --cream-3: #F5F5DC;
+  --cream-bg: #F3ECD9;
+  --grey: #999999;
+
+  --font-heading: 'playfair Display', serif;
+  --font-script: 'cormorant Garamond', serif;
+  --font-body: 'work Sans', sans-serif;
+  --font-body-2: 'inter', sans-serif;
+
+  --max-width: 1200px;
+}
